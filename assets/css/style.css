@@ -1,0 +1,377 @@
+/* ============================================================
+   Custom Stylesheet - Aplikasi PPDB SMK PGRI 2 Ponorogo
+   Pelengkap Bootstrap 5 (Responsif Desktop & Smartphone)
+   ============================================================ */
+
+:root {
+    --ppdb-navy: #0f2c59;
+    --ppdb-navy-dark: #091d3d;
+    --ppdb-primary: #1d4ed8;
+    --ppdb-primary-soft: #eff6ff;
+    --ppdb-accent: #f59e0b;
+    --ppdb-accent-hover: #d97706;
+    --ppdb-teal: #0d9488;
+    --ppdb-teal-soft: #f0fdfa;
+    --ppdb-bg: #f4f7fb;
+    --ppdb-text: #1e293b;
+    --ppdb-muted: #64748b;
+    --ppdb-border: #e2e8f0;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background-color: var(--ppdb-bg);
+    color: var(--ppdb-text);
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar-ppdb {
+    background: linear-gradient(135deg, var(--ppdb-navy-dark) 0%, var(--ppdb-navy) 100%);
+    box-shadow: 0 4px 20px rgba(9, 29, 61, 0.14);
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: rgba(245, 158, 11, 0.18);
+    border: 1px solid rgba(245, 158, 11, 0.4);
+    color: var(--ppdb-accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+    flex-shrink: 0;
+}
+
+.brand-title {
+    font-weight: 700;
+    font-size: 1.05rem;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.brand-subtitle {
+    font-size: 0.72rem;
+    color: rgba(255, 255, 255, 0.72);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--ppdb-navy-dark) 0%, var(--ppdb-navy) 55%, #17418a 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    padding: 4.5rem 0 5rem;
+}
+
+.hero-section::before {
+    content: "";
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 420px;
+    height: 420px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(245, 158, 11, 0.18) 0%, rgba(245, 158, 11, 0) 70%);
+    pointer-events: none;
+}
+
+.hero-section::after {
+    content: "";
+    position: absolute;
+    bottom: -140px;
+    left: -100px;
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.22) 0%, rgba(59, 130, 246, 0) 70%);
+    pointer-events: none;
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: #fde68a;
+    padding: 0.45rem 1rem;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.hero-highlight-card {
+    background: rgba(255, 255, 255, 0.09);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 1.25rem;
+}
+
+.btn-cta-accent {
+    background-color: var(--ppdb-accent);
+    border-color: var(--ppdb-accent);
+    color: #0f172a;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    box-shadow: 0 10px 24px rgba(245, 158, 11, 0.28);
+    transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-cta-accent:hover,
+.btn-cta-accent:focus {
+    background-color: var(--ppdb-accent-hover);
+    border-color: var(--ppdb-accent-hover);
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px rgba(217, 119, 6, 0.35);
+}
+
+/* Major Cards */
+.major-card {
+    border: 1px solid var(--ppdb-border);
+    border-radius: 1.25rem;
+    background: #ffffff;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    overflow: hidden;
+}
+
+.major-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(15, 44, 89, 0.1);
+}
+
+.major-card-rpl .major-top-bar {
+    height: 6px;
+    background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+}
+
+.major-card-tkj .major-top-bar {
+    height: 6px;
+    background: linear-gradient(90deg, #0d9488, #14b8a6);
+}
+
+.major-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+}
+
+.major-icon-rpl {
+    background-color: var(--ppdb-primary-soft);
+    color: var(--ppdb-primary);
+}
+
+.major-icon-tkj {
+    background-color: var(--ppdb-teal-soft);
+    color: var(--ppdb-teal);
+}
+
+/* Step Cards */
+.step-number {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--ppdb-primary-soft);
+    color: var(--ppdb-primary);
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Form Page */
+.page-header-banner {
+    background: linear-gradient(135deg, var(--ppdb-navy-dark) 0%, var(--ppdb-navy) 100%);
+    color: #ffffff;
+    padding: 2.5rem 0 4.5rem;
+}
+
+.form-wrapper-card {
+    margin-top: -3rem;
+    border: 1px solid var(--ppdb-border);
+    border-radius: 1.25rem;
+    background: #ffffff;
+    box-shadow: 0 14px 36px rgba(15, 44, 89, 0.08);
+}
+
+.section-divider {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ppdb-primary);
+    border-bottom: 2px solid var(--ppdb-primary-soft);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--ppdb-text);
+    font-size: 0.92rem;
+}
+
+.form-control,
+.form-select {
+    border-radius: 0.65rem;
+    border-color: #cbd5e1;
+    padding: 0.65rem 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--ppdb-primary);
+    box-shadow: 0 0 0 0.2rem rgba(29, 78, 216, 0.14);
+}
+
+.gender-option {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 0.75rem;
+    padding: 0.65rem 1rem;
+    cursor: pointer;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.gender-option:hover {
+    border-color: var(--ppdb-primary);
+    background-color: #f8fafc;
+}
+
+.gender-option.is-selected {
+    border-color: var(--ppdb-primary);
+    background-color: var(--ppdb-primary-soft);
+}
+
+/* Real-time feedback helpers */
+.live-feedback {
+    font-size: 0.82rem;
+    margin-top: 0.35rem;
+    min-height: 1.25rem;
+}
+
+.digit-counter-badge {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    background-color: #e2e8f0;
+    color: #334155;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.digit-counter-badge.counter-valid {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.digit-counter-badge.counter-invalid {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+.digit-counter-badge.counter-progress {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+/* Dynamic Jurusan Info Box (onchange event) */
+.jurusan-info-box {
+    border-radius: 0.9rem;
+    padding: 1rem 1.15rem;
+    margin-top: 0.85rem;
+    border-left: 4px solid var(--ppdb-primary);
+    background-color: var(--ppdb-primary-soft);
+    animation: fadeSlideIn 0.25s ease-out;
+}
+
+.jurusan-info-box.jurusan-tkj {
+    border-left-color: var(--ppdb-teal);
+    background-color: var(--ppdb-teal-soft);
+}
+
+@keyframes fadeSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Modal Summary Table */
+.summary-table th {
+    width: 38%;
+    color: var(--ppdb-muted);
+    font-weight: 600;
+    background-color: #f8fafc;
+}
+
+.summary-table td {
+    font-weight: 600;
+    color: var(--ppdb-text);
+    word-break: break-word;
+}
+
+/* Result / Proof Card */
+.receipt-card {
+    border: 1px solid var(--ppdb-border);
+    border-radius: 1.25rem;
+    background: #ffffff;
+    overflow: hidden;
+    box-shadow: 0 14px 36px rgba(15, 44, 89, 0.08);
+}
+
+.receipt-header {
+    background: linear-gradient(135deg, var(--ppdb-navy-dark) 0%, var(--ppdb-navy) 100%);
+    color: #ffffff;
+    padding: 1.75rem 2rem;
+}
+
+.receipt-highlight {
+    background: #f8fafc;
+    border: 1px solid var(--ppdb-border);
+    border-radius: 0.9rem;
+    padding: 1rem 1.25rem;
+}
+
+.footer-ppdb {
+    background-color: var(--ppdb-navy-dark);
+    color: rgba(255, 255, 255, 0.78);
+}
+
+/* Print Styles for Bukti Pendaftaran */
+@media print {
+    body {
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .no-print,
+    nav,
+    footer {
+        display: none !important;
+    }
+
+    .receipt-card {
+        box-shadow: none !important;
+        border: 1.5px solid #334155 !important;
+        margin: 0 !important;
+    }
+
+    .receipt-header {
+        background: #0f2c59 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+}
